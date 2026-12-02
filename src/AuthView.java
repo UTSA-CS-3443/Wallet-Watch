@@ -113,9 +113,6 @@ public final class AuthView {
             switchMode.setManaged(false);
         }
 
-        Button guest = UiKit.button("Continue as guest", "secondary-button");
-        guest.setMaxWidth(Double.MAX_VALUE);
-        guest.setOnAction(e -> app.useDemo());
 
         Label footnote = UiKit.muted(
                 "Your account is stored locally. No email is sent."
@@ -124,7 +121,7 @@ public final class AuthView {
 
         VBox form = new VBox(14,
                 heading, subtitle, fields, error,
-                submit, switchMode, guest, footnote
+                submit, switchMode, footnote
         );
         form.getStyleClass().add("auth-form");
         form.setPrefWidth(360);
